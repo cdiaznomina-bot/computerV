@@ -1,0 +1,17 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Datos biométricos: las fotos de las personas NO se suben
+personas/
+
+# Embeddings que DeepFace guarda en la carpeta de personas
+*.pkl
+*.npz
+
+# Registro de asistencia (datos personales)
+asistencia.csv
+
+# Python
+__pycache__/
+*.pyc
